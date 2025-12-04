@@ -1,0 +1,108 @@
+[
+  {
+    "id": "1",
+    "title": "大图新闻：火箭成功发射｜我国新一代运载火箭圆满完成首飞",
+    "desc": "2025年1月2日上午，我国新一代运载火箭在西昌卫星发射中心成功点火升空，约620秒后顺利将试验载荷送入预定轨道。这次发射任务标志着我国在新一代航天运输系统建设上取得又一关键进展，火箭采用了全新的液氧甲烷发动机，具备更高的可靠性和更低的发射成本。任务团队表示，这次首飞的成功为后续大规模星座组网、深空探测任务奠定了坚实基础。",
+    "imageUrl": "https://picsum.photos/800/450?random=1",
+    "thumbUrl": null,
+    "videoUrl": null,
+    "duration": null,
+    "author": "新华社",
+    "publishTime": "2025-01-02 10:23:00",
+    "type": "big_image"
+  },
+  {
+    "id": "h1",
+    "title": "横向热门视频列表",
+    "desc": "这里是一组视频列表，可以横向滑动播放",
+    "imageUrl": null,
+    "thumbUrl": null,
+    "videoUrl": null,
+    "type": "horizontal_video_list",
+    "videos": [
+      {
+        "id": "v1",
+        "title": "横向视频 1",
+        "desc": "这是横向列表里的第一个视频",
+        "coverUrl": "https://picsum.photos/400/250?random=10",
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4"
+      },
+      {
+        "id": "v2",
+        "title": "横向视频 2",
+        "desc": "这是横向列表里的第二个视频",
+        "coverUrl": "https://picsum.photos/400/250?random=11",
+        "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+      },
+      {
+        "id": "v3",
+        "title": "横向视频 3",
+        "desc": "第三个横向视频",
+        "coverUrl": "https://picsum.photos/400/250?random=12",
+        "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+      },
+      {
+        "id": "v4",
+        "title": "横向视频 4",
+        "desc": "第四个横向视频",
+        "coverUrl": "https://picsum.photos/400/250?random=13",
+        "videoUrl": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4"
+      },
+      {
+        "id": "v5",
+        "title": "横向视频 5",
+        "desc": "第五个横向视频",
+        "coverUrl": "https://picsum.photos/400/250?random=14",
+        "videoUrl": "https://samplelib.com/lib/preview/mp4/sample-10s.mp4"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "小图新闻：今日天气不错｜全国多地迎来晴好时光",
+    "desc": "2025年1月2日早间，中央气象台发布最新天气简报：受弱冷空气影响减弱，全国大部分地区以晴到多云为主，气温较昨日小幅回升。华北、华东和华南地区的能见度普遍较好，适合出行与户外活动。专家提醒，尽管天气转晴，但早晚温差依然明显，公众外出仍需注意适当保暖。",
+    "imageUrl": null,
+    "thumbUrl": "https://picsum.photos/200/200?random=2",
+    "videoUrl": null,
+    "duration": null,
+    "author": "中央气象台",
+    "publishTime": "2025-01-02 08:00:00",
+    "type": "small_image"
+  },
+  {
+    "id": "3",
+    "title": "视频：猫咪玩耍合集",
+    "desc": "真实可播放的视频案例，列表展示封面，点击后可以进入视频播放页。",
+    "imageUrl": null,
+    "thumbUrl": "https://picsum.photos/800/450?random=3",
+    "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "duration": "10:12",
+    "author": "可爱动物台",
+    "publishTime": "2025-01-01 19:30:00",
+    "type": "video"
+  },
+  {
+    "id": "4",
+    "title": "视频：城市夜景延时摄影",
+    "desc": "高质量延时摄影视频，展示城市流动之美。",
+    "imageUrl": null,
+    "thumbUrl": "https://picsum.photos/800/450?random=4",
+    "videoUrl": "https://media.w3.org/2010/05/video/movie_300.mp4",
+    "duration": "05:46",
+    "author": "视觉艺术工作室",
+    "publishTime": "2024-12-30 22:00:00",
+    "type": "video"
+  },
+  {
+    "id": "5",
+    "title": "视频：无人机航拍海岸线",
+    "desc": "航拍视频记录壮丽海岸线景色，适合用于展示旅行、风光类内容。",
+    "imageUrl": null,
+    "thumbUrl": "https://picsum.photos/800/450?random=5",
+    "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "duration": "12:20",
+    "author": "SkyFly Studio",
+    "publishTime": "2025-01-01 14:00:00",
+    "type": "video"
+  }
+]

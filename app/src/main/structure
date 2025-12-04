@@ -1,0 +1,85 @@
+app/
+ ├── .gradle/
+ ├── build/
+ │
+ └── src/
+      ├── androidTest/
+      │
+      └── main/
+           ├── assets/
+           │     ├── feed_a.json
+           │     └── feed_b.json
+           │
+           └── java/
+           │     └── com.example.myapplication/
+           │         ├── MyApp.kt
+           │         │
+           │         ├── model/
+           │         │     ├── FeedResponseItem.kt
+           │         │     └── FeedUiModels.kt
+           │         │
+           │         ├── network/
+           │         │     ├── FeedApi.kt
+           │         │     ├── LocalJsonInterceptor.kt
+           │         │     └── NetworkModule.kt
+           │         │
+           │         ├── repository/
+           │         │     └── FeedRepository.kt
+           │         │
+           │         └── ui/
+           │               ├── binder/
+           │               │     ├── BigImageItemBinder.kt
+           │               │     ├── SmallImageItemBinder.kt
+           │               │     ├── VideoHorizontalInnerAdapter.kt
+           │               │     ├── VideoHorizontalListBinder.kt
+           │               │     └── VideoItemBinder.kt
+           │               │
+           │               ├── listener/
+           │               │     └── OnFeedItemInteractionListener.kt
+           │               │
+           │               ├── DetailActivity.kt
+           │               ├── DisplayItem.kt
+           │               ├── FeedViewModel.kt
+           │               ├── FeedViewState.kt
+           │               ├── MainActivity.kt
+           │               ├── VideoPlayerActivity.kt
+           │               └── VideoPlayerManager.kt
+           ├── res/
+           │     ├── drawable/
+           │     │     ├── ic_appicon.jpeg
+           │     │     ├── ic_launcher_background.xml
+           │     │     └── ic_launcher_foreground.xml
+           │     │
+           │     ├── layout/
+           │     │     ├── activity_detail.xml
+           │     │     ├── activity_main.xml
+           │     │     ├── activity_video_player.xml
+           │     │     ├── item_big_image.xml
+           │     │     ├── item_small_image.xml
+           │     │     ├── item_video.xml
+           │     │     ├── item_video_horizontal_inner.xml
+           │     │     ├── item_video_horizontal_list.xml
+           │     │     └── toolbar_custom.xml
+           │     │
+           │     ├── mipmap-anydpi-v26/
+           │     ├── mipmap-hdpi/
+           │     ├── mipmap-mdpi/
+           │     ├── mipmap-xhdpi/
+           │     ├── mipmap-xxhdpi/
+           │     ├── mipmap-xxxhdpi/
+           │     │     └── ic_launcher-playstore.png
+           │     │
+           │     ├── values/
+           │     │     └── （colors.xml / themes.xml / strings.xml 等）
+           │     │
+           │     ├── values-night/
+           │     │     └── （夜间主题相关 xml）
+           │     │
+           │     └── xml/
+           │           ├── backup_rules.xml
+           │           ├── data_extraction_rules.xml
+           │           └── network_security_config.xml
+           │
+           ├── AndroidManifest.xml
+           │
+           └── ic_launcher-playstore.png   ← 有些项目会放在根部（你截图中是）

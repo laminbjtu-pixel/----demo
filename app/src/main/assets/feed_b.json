@@ -1,0 +1,102 @@
+[
+  {
+    "id": "4",
+    "title": "大图新闻 B：遥感卫星发回高清照片｜我国新一代遥感系统首次实现实时高分成像",
+    "desc": "2025年1月3日凌晨，我国新一代高分辨率遥感卫星成功完成在轨测试，并向地面指挥中心回传首批高清影像。此次照片清晰度达到亚米级，覆盖城市、农田、海岸等多类区域，为自然资源调查、生态环境监测与灾害预警提供了重要数据。",
+    "imageUrl": "https://picsum.photos/800/450?random=40",
+    "thumbUrl": null,
+    "videoUrl": null,
+    "duration": null,
+    "author": "国家遥感中心",
+    "publishTime": "2025-01-03 09:10:00",
+    "type": "big_image"
+  },
+  {
+    "id": "5",
+    "title": "小图新闻 B：地铁新线路开通｜城市通勤效率进一步提升",
+    "desc": "2025年1月3日上午，XX市轨道交通 8 号线正式开通试运行，全线贯穿多个主要商务区及居住区，将有效缓解高峰期道路交通压力。市民表示，新线路提供了更快捷便捷的出行方式。",
+    "imageUrl": null,
+    "thumbUrl": "https://picsum.photos/200/200?random=50",
+    "videoUrl": null,
+    "duration": null,
+    "author": "城市交通集团",
+    "publishTime": "2025-01-03 08:00:00",
+    "type": "small_image"
+  },
+
+  {
+    "id": "h2",
+    "title": "热门视频｜横向滑动查看更多",
+    "desc": "第二组数据的横向视频列表示例。",
+    "imageUrl": null,
+    "thumbUrl": null,
+    "videoUrl": null,
+    "duration": null,
+    "author": "视频推荐系统",
+    "publishTime": "2025-01-03 11:30:00",
+    "type": "horizontal_video_list",
+    "videos": [
+      {
+        "id": "v21",
+        "title": "横向视频 B1：黄昏城市航拍",
+        "desc": "展示城市黄昏的光影魅力。",
+        "coverUrl": "https://picsum.photos/400/250?random=21",
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4"
+      },
+      {
+        "id": "v22",
+        "title": "横向视频 B2：高山云海流动延时",
+        "desc": "航拍记录云海翻腾瞬间。",
+        "coverUrl": "https://picsum.photos/400/250?random=22",
+        "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+      },
+      {
+        "id": "v23",
+        "title": "横向视频 B3：猫咪搞笑合集",
+        "desc": "轻松愉快的猫咪日常。",
+        "coverUrl": "https://picsum.photos/400/250?random=23",
+        "videoUrl": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4"
+      },
+      {
+        "id": "v24",
+        "title": "横向视频 B4：街头慢动作摄影",
+        "desc": "独特的街头慢动作瞬间。",
+        "coverUrl": "https://picsum.photos/400/250?random=24",
+        "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+      },
+      {
+        "id": "v25",
+        "title": "横向视频 B5：炫酷无人机翻越山谷",
+        "desc": "高速飞行视角带来极致体验。",
+        "coverUrl": "https://picsum.photos/400/250?random=25",
+        "videoUrl": "https://samplelib.com/lib/preview/mp4/sample-10s.mp4"
+      }
+    ]
+  },
+
+  {
+    "id": "6",
+    "title": "视频 B：深海探索纪录片片段｜神秘的海底世界",
+    "desc": "这段短片展示了深海探测设备捕捉到的珍贵画面，包括海底热泉、稀有生物与地质构造。视频由专业团队在 3000 米深处实地拍摄完成，是科普教育的重要素材。",
+    "imageUrl": null,
+    "thumbUrl": "https://picsum.photos/800/450?random=60",
+    "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "duration": "06:45",
+    "author": "深海研究院",
+    "publishTime": "2025-01-02 20:15:00",
+    "type": "video"
+  },
+
+  {
+    "id": "7",
+    "title": "视频 B：冬季雪山航拍｜纯白世界的震撼美景",
+    "desc": "航拍团队记录了北方雪山的壮丽景色，展现冰雪雕刻般的山脉轮廓。视频以高清形式呈现，让观众仿佛置身纯白雪原。",
+    "imageUrl": null,
+    "thumbUrl": "https://picsum.photos/800/450?random=61",
+    "videoUrl": "https://media.w3.org/2010/05/video/movie_300.mp4",
+    "duration": "04:20",
+    "author": "冰雪影像工作室",
+    "publishTime": "2025-01-03 07:45:00",
+    "type": "video"
+  }
+]
